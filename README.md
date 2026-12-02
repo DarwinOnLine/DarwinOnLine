@@ -24,11 +24,11 @@ I build robust web applications and open-source tools. I love clean architecture
 
 **🇫🇷 Français**
 <!-- BLOG-POST-LIST-FR:START -->
+- [Qui tient le manche ?](https://darwinonline.github.io/fr/blog/qui-tient-le-manche)
 - [Je ne code plus, je tranche](https://darwinonline.github.io/fr/blog/je-ne-code-plus-je-tranche)
 - [Lignes rouges](https://darwinonline.github.io/fr/blog/ia-contre-etat-qui-fixe-les-limites)
 - [SOLID : autopsie d&#39;un boys band](https://darwinonline.github.io/fr/blog/solid-autopsie-d-un-boys-band)
 - [DRY, KISS, YAGNI : trois acronymes, trois pièges](https://darwinonline.github.io/fr/blog/dry-kiss-yagni-trois-acronymes-trois-pieges)
-- [La comédie de la maîtrise](https://darwinonline.github.io/fr/blog/la-comedie-de-la-maitrise)
 <!-- BLOG-POST-LIST-FR:END -->
 
 **🇬🇧 English**
